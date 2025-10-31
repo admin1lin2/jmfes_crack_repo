@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/li"
+        android:id="@+id/navigation_1"
+        android:title="首页"/>
+    <item
+        android:icon="@drawable/ben"
+        android:id="@+id/navigation_2"
+        android:title="工具"/>
+    <item
+        android:icon="@drawable/kai"
+        android:id="@+id/navigation_3"
+        android:title="娱乐"/>
+    <item
+        android:icon="@drawable/xin"
+        android:id="@+id/navigation_4"
+        android:title="个人中心"/>
+</menu>

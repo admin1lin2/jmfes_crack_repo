@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <EditText
+        android:textSize="24sp"
+        android:gravity="start|top"
+        android:id="@+id/word_str"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:minHeight="250dp"
+        android:hint="请输入单词"
+        android:ems="10"
+        android:inputType="textMultiLine"/>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:textStyle="italic|bold"
+            android:id="@+id/btn_submit"
+            android:background="@drawable/bg_btn"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:text="查询"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:textAllCaps="true"
+            android:textAlignment="center"/>
+    </LinearLayout>
+    <WebView
+        android:id="@+id/text_result"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="WebView"/>
+</LinearLayout>

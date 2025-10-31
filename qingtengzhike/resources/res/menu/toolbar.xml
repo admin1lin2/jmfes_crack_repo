@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:icon="@drawable/wifi"
+        android:id="@+id/wifi"
+        android:title="WIFI"
+        app:showAsAction="always"/>
+    <item
+        android:icon="@drawable/protect"
+        android:id="@+id/protect"
+        android:title="锁定"
+        app:showAsAction="always"/>
+    <item
+        android:icon="@drawable/pen"
+        android:id="@+id/linkpen"
+        android:title="智码笔"
+        app:showAsAction="always"/>
+    <item
+        android:icon="@drawable/about"
+        android:id="@+id/about"
+        android:title="关于"
+        app:showAsAction="always"/>
+</menu>

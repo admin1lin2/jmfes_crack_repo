@@ -1,0 +1,40 @@
+package com.google.android.material.internal;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import android.view.View;
+import android.widget.FrameLayout;
+
+/* loaded from: classes.dex */
+public class TouchObserverFrameLayout extends FrameLayout {
+
+    /* renamed from: c */
+    private View.OnTouchListener f7974c;
+
+    public TouchObserverFrameLayout(Context context) {
+        super(context);
+    }
+
+    public TouchObserverFrameLayout(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+    }
+
+    public TouchObserverFrameLayout(Context context, AttributeSet attributeSet, int i6) {
+        super(context, attributeSet, i6);
+    }
+
+    @Override // android.view.ViewGroup
+    public boolean onInterceptTouchEvent(MotionEvent motionEvent) {
+        View.OnTouchListener onTouchListener = this.f7974c;
+        if (onTouchListener != null) {
+            onTouchListener.onTouch(this, motionEvent);
+        }
+        return super.onInterceptTouchEvent(motionEvent);
+    }
+
+    @Override // android.view.View
+    public void setOnTouchListener(View.OnTouchListener onTouchListener) {
+        this.f7974c = onTouchListener;
+    }
+}
